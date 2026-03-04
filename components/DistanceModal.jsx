@@ -16,6 +16,7 @@ export default function DistanceModal({
       <View style={styles.overlay}>
         <View style={styles.modal}>
           <Text style={styles.title}>{team.name}</Text>
+          {/*Distance to stadium button works with slight delay */}
           <Text style={styles.text}>
             Distance to stadium: {distance} km
           </Text>

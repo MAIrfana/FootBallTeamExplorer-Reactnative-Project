@@ -53,7 +53,7 @@ npm cache clean --force
 
 ** Code Style & Maintainability
 
---> Avoided over-engineering and unnecessary abstractions.
+--> Avoided over engineering and unnecessary abstractions.
 
 --> Added intent-based comments to explain design decisions and trade-offs.
 

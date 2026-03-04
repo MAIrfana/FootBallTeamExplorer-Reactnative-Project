@@ -1,7 +1,14 @@
 import React from "react";
 import { View, Text, StyleSheet, TouchableOpacity } from "react-native";
+//import { FavouriteContext } from "./FavouriteContext";
+
 
 export default function TeamCard({ team, onDistance }) {
+
+  //const {favouriteTeams,toggleFavourite} = useContext(FavouriteContext);
+
+
+  //const isFavourite= favouriteTeams.includes(team.id);
   return (
     <View style={styles.card}>
       <Text style={styles.name}>{team.name}</Text>
